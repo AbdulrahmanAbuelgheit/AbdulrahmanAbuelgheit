@@ -1,12 +1,14 @@
-<!-- Wide Top Banner -->
+<!-- Wide Top Banner with Frame -->
 <p align="center">
-  <img src="./banner.jpg" alt="Abdulrahman Abuelgheit - ITI Mansoura" width="100%" style="border-radius: 10px;" />
+  <kbd>
+    <img src="./banner.jpg" alt="Abdulrahman Abuelgheit - ITI Mansoura" width="100%" />
+  </kbd>
 </p>
 
 <!-- Animated Typing Header -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&multiline=false&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Abdulrahman+Abuelgheit;Full+Stack+%26+CRM+Developer+%40+CSC;Microsoft+Dynamics+365+CRM+%26+Power+Platform;Healthcare+(HIS)+%26+ERP+Solutions+%7C+ITI+9-Month+Graduate" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=900&color=06B6D4&center=true&vCenter=true&multiline=false&width=680&lines=Hi+%F0%9F%91%8B%2C+I'm+Abdulrahman+Abuelgheit;Full+Stack+%26+CRM+Developer+%40+CSC;Microsoft+Dynamics+365+CRM+%26+Power+Platform;Healthcare+(HIS)+%26+ERP+Solutions;ITI+9-Month+Graduate+%7C+ICPC+Programmer" alt="Typing SVG" />
   </a>
 </p>
 
@@ -85,19 +87,24 @@
 
 ---
 
-## 📊 GitHub Analytics
+## 🏆 Certifications & Achievements
 
-<p align="center">
-  <a href="https://github.com/AbdulrahmanAbuelgheit">
-    <img src="https://github-readme-stats.vercel.app/api?username=AbdulrahmanAbuelgheit&show_icons=true&title_color=06b6d4&text_color=ffffff&icon_color=06b6d4&bg_color=0f172a&hide_border=true" height="165" alt="GitHub Stats" />
-  </a>
-  <a href="https://github.com/AbdulrahmanAbuelgheit">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulrahmanAbuelgheit&layout=compact&langs_count=8&title_color=06b6d4&text_color=ffffff&icon_color=06b6d4&bg_color=0f172a&hide_border=true" height="165" alt="Top Languages" />
-  </a>
-</p>
+- 🎓 **Information Technology Institute (ITI)** — 9-Month Professional Training Program (PD)
+- 🎤 **Technical Interviewer** — ITI Job Fair 2026 (Mansoura)
+- 🏅 **ICPC 2022** — International Collegiate Programming Contest Participant (Alexandria)
+- 🚀 **InnovEgypt** — Business Leading Program Graduate
 
 ---
 
-## 🤝 Let's Collaborate
+## 🤝 Let's Build Together
 
-I'm always open to new opportunities, enterprise projects, and collaborations. Feel free to reach out on **LinkedIn, WhatsApp, or GitHub**!
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1200&color=94A3B8&center=true&vCenter=true&multiline=false&width=700&lines=Open+to+Enterprise+Projects%2C+CRM+Solutions+%26+Collaborations.;Let's+connect+on+LinkedIn%2C+WhatsApp%2C+or+GitHub!" alt="Closing Typing SVG" />
+  </a>
+</p>
+
+<!-- Animated Footer Wave -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:0e7490,100:0f172a&height=90&section=footer" width="100%" />
+</p>
