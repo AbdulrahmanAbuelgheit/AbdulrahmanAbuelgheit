@@ -1,77 +1,90 @@
-<h1 align="center">Hi 👋, I'm Abdulrahman Abuelgheit</h1>
-<h3 align="center">Full Stack & CRM Developer | .NET Specialist | ITI 9-Month Graduate | CSC Company</h3>
+<!-- Animated Header Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0e7490,100:06b6d4&height=210&section=header&text=Abdulrahman%20Abuelgheit&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20%26%20Dynamics%20365%20CRM%20Developer&descAlignY=62&descSize=18" width="100%" />
+</p>
+
+<!-- Animated Typing Effect -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&multiline=false&width=650&lines=Full+Stack+.NET+Developer+%40+CSC;Microsoft+Dynamics+365+CRM+%26+Power+Platform;ITI+9-Month+Graduate+%7C+ICPC+Programmer;Building+Healthcare+(HIS)+%26+ERP+Solutions" alt="Typing SVG" />
+  </a>
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+- 💼 **.NET Full Stack & CRM Developer** with **2+ years of experience at CSC**, contributing to **Healthcare Information Systems (HIS)** and **ERP solutions** for the **Saudi Ministry of Health**.
+- 🚀 Independently built a **live production Patient Portal** with seamless third-party integrations.
+- 🧩 **Microsoft Dynamics 365 CRM & Power Platform** specialist, experienced in enterprise customization and workflow automation.
+- 🏆 **ICPC Competitive Programmer**, **ITI 9-Month Diploma** & **InnovEgypt Business Leading** graduate.
+- 🎤 **Technical Interviewer** at **ITI Job Fair 2026**, with strong experience collaborating in multinational teams.
+
+---
+
+## 📫 Connect With Me
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="50">
-</p>
-
----
-
-## 🛠 About Me
-
-	
-.NET Full Stack Developer with 1+ year at CSC, contributing to Healthcare Information Systems (HIS) and ERP solutions for the Saudi Ministry of Health, and independently building a live production Patient Portal with third-party integrations. ICPC competitive programmer, ITI 9-Month Diploma and InnovEgypt Business Leading graduate. Technical Interviewer at ITI Job Fair 2026. Experienced in working with multinational teams.
-
-
----
-
-## 📫 Contact Me  
-
-<p align="left">
   <a href="mailto:abdelrahmanabuelgheit7@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://wa.me/201041449775">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
   <a href="https://github.com/AbdulrahmanAbuelgheit">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/abdulrahman-abuelgheit">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-
 </p>
 
 ---
 
-## 🚀 Technologies & Tools  
+## 🚀 Technologies & Tools
 
+### 🏢 Enterprise & CRM
 <p align="left">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" width="36" height="36" alt="C#"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/.NET_Core_Logo.svg" width="36" height="36" alt=".NET Core"/>
-  <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" width="36" height="36" alt="Microsoft SQL Server"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/angularjs-colored.svg" width="36" height="36" alt="Angular"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="SASS"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="Node.js"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/oracle-colored.svg" width="36" height="36" alt="Oracle"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored.svg" width="36" height="36" alt="AWS"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git"/>
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Microsoft_Dynamics_365_CRM-002050?style=for-the-badge&logo=dynamics365&logoColor=white" alt="Dynamics 365 CRM" />
+  <img src="https://img.shields.io/badge/Microsoft_Power_Platform-742774?style=for-the-badge&logo=powerapps&logoColor=white" alt="Power Platform" />
+  <img src="https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Core" />
+</p>
+
+### 💻 Languages, Frameworks & Databases
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,cpp,c,ts,js,angular,html,css,sass,bootstrap,nodejs,docker,aws,git,linux&perline=8" alt="Tech Stack" />
+  </a>
+</p>
+
+### 🗄️ Databases & Servers
+<p align="left">
+  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
 </p>
 
 ---
 
+## 📊 GitHub Analytics
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/AbdulrahmanAbuelgheit">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulrahmanAbuelgheit&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt="Top Languages">
+    <img src="https://github-readme-stats.vercel.app/api?username=AbdulrahmanAbuelgheit&show_icons=true&title_color=06b6d4&text_color=ffffff&icon_color=06b6d4&bg_color=0f172a&hide_border=true" height="165" alt="GitHub Stats" />
+  </a>
+  <a href="https://github.com/AbdulrahmanAbuelgheit">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulrahmanAbuelgheit&layout=compact&langs_count=8&title_color=06b6d4&text_color=ffffff&icon_color=06b6d4&bg_color=0f172a&hide_border=true" height="165" alt="Top Languages" />
   </a>
 </p>
 
 ---
 
-## 🤝 Let's Collaborate  
+## 🤝 Let's Collaborate
 
-I'm always open to new opportunities and collaborations. Feel free to connect with me on **LinkedIn, WhatsApp, or GitHub**!  
+I'm always open to new opportunities, enterprise projects, and collaborations. Feel free to reach out on **LinkedIn, WhatsApp, or GitHub**!
 
+<!-- Animated Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:0e7490,100:0f172a&height=100&section=footer" width="100%" />
+</p>
