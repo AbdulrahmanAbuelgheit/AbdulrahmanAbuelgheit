@@ -1,24 +1,26 @@
-<!-- Animated Header Banner -->
+<!-- Wide Top Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0e7490,100:06b6d4&height=210&section=header&text=Abdulrahman%20Abuelgheit&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20%26%20Dynamics%20365%20CRM%20Developer&descAlignY=62&descSize=18" width="100%" />
+  <img src="./banner.jpg" alt="Abdulrahman Abuelgheit - ITI Mansoura" width="100%" style="border-radius: 10px;" />
 </p>
 
-<!-- Animated Typing Effect -->
+<!-- Animated Typing Header -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&multiline=false&width=650&lines=Full+Stack+.NET+Developer+%40+CSC;Microsoft+Dynamics+365+CRM+%26+Power+Platform;ITI+9-Month+Graduate+%7C+ICPC+Programmer;Building+Healthcare+(HIS)+%26+ERP+Solutions" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&multiline=false&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Abdulrahman+Abuelgheit;Full+Stack+%26+CRM+Developer+%40+CSC;Microsoft+Dynamics+365+CRM+%26+Power+Platform;Healthcare+(HIS)+%26+ERP+Solutions+%7C+ITI+9-Month+Graduate" alt="Typing SVG" />
   </a>
 </p>
+
+<h3 align="center">.NET Full Stack & CRM Developer | Blazor & Angular | Dynamics 365 & Power Platform</h3>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 💼 **.NET Full Stack & CRM Developer** with **2+ years of experience at CSC**, contributing to **Healthcare Information Systems (HIS)** and **ERP solutions** for the **Saudi Ministry of Health**.
-- 🚀 Independently built a **live production Patient Portal** with seamless third-party integrations.
-- 🧩 **Microsoft Dynamics 365 CRM & Power Platform** specialist, experienced in enterprise customization and workflow automation.
-- 🏆 **ICPC Competitive Programmer**, **ITI 9-Month Diploma** & **InnovEgypt Business Leading** graduate.
-- 🎤 **Technical Interviewer** at **ITI Job Fair 2026**, with strong experience collaborating in multinational teams.
+- 💼 **Full Stack & CRM Developer** with **2+ years of experience at CSC**, building **Healthcare Information Systems (HIS)** and **ERP solutions** for the **Saudi Ministry of Health** within multinational teams.
+- 🏥 Solely engineered and deployed a **live production Patient Portal** end-to-end with **WhatsApp Business API**, **SMS OTP**, and **Amazon Payment Services** integrations.
+- 🧩 **Microsoft Dynamics 365 CRM & Power Platform** specialist (Model-Driven & Canvas Apps, Dataverse, C# Plugins, Power Automate, Business Process Flows).
+- 🎓 **ITI 9-Month Post Graduate Diploma** (Professional Web Development & BI-infused CRM) & **B.Sc. in Computer Science** (Menoufia University — Graduation Project: *Smart Traffic*, Grade: **Excellent A+**).
+- 🏆 **ICPC 2022** Competitive Programmer, **InnovEgypt Business Leading** graduate, and **Technical Interviewer at ITI Job Fair 2026**.
 
 ---
 
@@ -43,27 +45,43 @@
 
 ## 🚀 Technologies & Tools
 
-### 🏢 Enterprise & CRM
+### 🏢 Enterprise, CRM & .NET Ecosystem
 <p align="left">
   <img src="https://img.shields.io/badge/Microsoft_Dynamics_365_CRM-002050?style=for-the-badge&logo=dynamics365&logoColor=white" alt="Dynamics 365 CRM" />
   <img src="https://img.shields.io/badge/Microsoft_Power_Platform-742774?style=for-the-badge&logo=powerapps&logoColor=white" alt="Power Platform" />
   <img src="https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET Core" />
+  <img src="https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white" alt="Blazor" />
+  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
 </p>
 
-### 💻 Languages, Frameworks & Databases
+### 💻 Languages, Frameworks & DevOps
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,cpp,c,ts,js,angular,html,css,sass,bootstrap,nodejs,docker,aws,git,linux&perline=8" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,cpp,c,ts,js,angular,html,css,bootstrap,nodejs,docker,git,linux,postman&perline=8" alt="Tech Stack" />
   </a>
 </p>
 
-### 🗄️ Databases & Servers
+### 🗄️ Databases & AI
 <p align="left">
   <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/LLMs_%26_RAG-06B6D4?style=for-the-badge&logo=openai&logoColor=white" alt="LLMs & RAG" />
 </p>
+
+---
+
+## 🔥 Featured Projects
+
+- **🏥 Patient Portal (Live Production)** — `Blazor` · `ASP.NET Core Web API` · `SQL Server` · `EF Core`
+  - Integrated with HIS for medical records, lab/radiology results, doctor booking, WhatsApp Business API, SMS OTP, and Amazon Payment Services.
+- **🏨 Hospital Information System (HIS)** — `Blazor` · `MudBlazor` · `ASP.NET Core Web API` · `SQL Server`
+  - Production-grade healthcare system serving organizations under the Saudi Ministry of Health.
+- **💡 Investly (AI Idea-Investor Platform)** — `Angular 19` · `ASP.NET Core Web API` · `JWT` · `AI Matching`
+  - Role-based dashboards with an AI matching engine connecting investors with business proposals.
+- **🛒 E-Commerce Inventory Management** — `Angular 19` · `Node.js` · `Express.js` · `MongoDB` · `Chart.js`
+  - Multi-role platform (Customer, Cashier, Manager, Seller, Admin) with real-time analytics dashboards.
 
 ---
 
@@ -83,8 +101,3 @@
 ## 🤝 Let's Collaborate
 
 I'm always open to new opportunities, enterprise projects, and collaborations. Feel free to reach out on **LinkedIn, WhatsApp, or GitHub**!
-
-<!-- Animated Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:0e7490,100:0f172a&height=100&section=footer" width="100%" />
-</p>
