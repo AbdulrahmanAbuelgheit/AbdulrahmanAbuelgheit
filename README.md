@@ -83,27 +83,32 @@
   - Integrated with HIS for medical records, lab/radiology results, doctor booking, WhatsApp Business API, SMS OTP, and Amazon Payment Services.
 - **🏨 Hospital Information System (HIS)** — `Blazor` · `MudBlazor` · `ASP.NET Core Web API` · `SQL Server`
   - Production-grade healthcare system serving organizations under the Saudi Ministry of Health.
-- **💡 Investly (AI Idea-Investor Platform)** — `Angular 19` · `ASP.NET Core Web API` · `JWT` · `AI Matching`
+- **💡 Investly (AI Idea-Investor Platform)** — [View Repositories](https://github.com/Investly-ITI) | `Angular 19` · `ASP.NET Core Web API` · `JWT` · `AI Matching`
   - Role-based dashboards with an AI matching engine connecting investors with business proposals.
-- **🛒 E-Commerce Inventory Management** — `Angular 19` · `Node.js` · `Express.js` · `MongoDB` · `Chart.js`
+- **🛒 E-Commerce Inventory Management** — [View Repository](https://github.com/AbdulrahmanAbuelgheit/eCommerce-Invetory-System) | [View Demo](https://www.linkedin.com/posts/abdulrahman-abuelgheit_meanstack-angular-nodejs-ugcPost-7325204964316737536-z1PO/) | `Angular 19` · `Node.js` · `Express.js` · `MongoDB` · `Chart.js`
   - Multi-role platform (Customer, Cashier, Manager, Seller, Admin) with real-time analytics dashboards.
 
 ---
 
 ## 🏆 Certifications & Achievements
 
-- 🎓 **Information Technology Institute (ITI)** — 9-Month Professional Training Program (PD)
+- 🎓 **Information Technology Institute (ITI)** — PD 9-Month (*Oct 2024 – Jun 2025*) · [View Certificate](https://drive.google.com/file/d/1iFjLc4uo3qWTCKQgg_Mbn5qF4RJrPRcm/view)
+- 🚀 **InnovEgypt** — Business Leading (*Sep 2023 – Oct 2023*) · [View Certificate](https://drive.google.com/file/d/1TeTa6YG_VL0r6VRL9ZKSIKVJGYWKdEYr/view)
+- 🏅 **ICPC 2022** — Problem Solving (*Aug 2022*) · [View Certificate](https://drive.google.com/file/d/1AAUuTleP1ud9VixHB8HK3nKIw6pdY1XZ/view)
+- 💻 **Information Technology Institute (ITI)** — Desktop Application (*Aug 2022 – Sep 2022*) · [View Certificate](https://drive.google.com/file/d/1BUXYbTRCSgkuURTdYDU1AB0gibOjfCMY/view)
+- 📚 **Mahara Tech** — Freelancing, Mastering OOP, Database Fundamentals & Front-End Development (*Aug 2024 – Apr 2025*) · [View Certificates](https://drive.google.com/drive/folders/1n3FlDa9fmO0P84VkIkoupV0G_qrUSxi8)
 - 🎤 **Technical Interviewer** — ITI Job Fair 2026 (Mansoura)
-- 🏅 **ICPC 2022** — International Collegiate Programming Contest Participant (Alexandria)
-- 🚀 **InnovEgypt** — Business Leading Program Graduate
 
 ---
 
-## 📊 Most Used Languages
+## 📊 Most Used Languages & Repositories
 
 <p align="center">
   <a href="https://github.com/AbdulrahmanAbuelgheit">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulrahmanAbuelgheit&layout=compact&langs_count=10&title_color=06b6d4&text_color=ffffff&icon_color=06b6d4&bg_color=0f172a&hide_border=true" alt="Top Languages" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulrahmanAbuelgheit&layout=compact&langs_count=10&title_color=06b6d4&text_color=ffffff&icon_color=06b6d4&bg_color=0f172a&hide_border=true" width="48%" alt="Top Languages" />
+  </a>
+  <a href="https://github.com/AbdulrahmanAbuelgheit">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AbdulrahmanAbuelgheit&theme=tokyonight" width="48%" alt="Repos per Language" />
   </a>
 </p>
 
